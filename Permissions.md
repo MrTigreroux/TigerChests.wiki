@@ -4,9 +4,9 @@
 
 | Permission  | Effect  |
 | ----------- | ------- |
-| `tigerreports.create` | Allows to create chests _(not needed if `Config: ChestCreation: PermissionRequired` is disabled in config.yml)_.
-| `tigerreports.addpages` | Allows to add pages to chests _(not needed if `Config: PageAddition: PermissionRequired` is disabled in config.yml)_.
-| `tigerreports.bypass` | Allows to open and edit contents of all chests bypassing the security.
+| `tigerchests.create` | Allows to create chests _(not needed if `Config: ChestCreation: PermissionRequired` is disabled in config.yml)_.
+| `tigerchests.addpages` | Allows to add pages to chests _(not needed if `Config: PageAddition: PermissionRequired` is disabled in config.yml)_.
+| `tigerchests.bypass` | Allows to open and edit contents of all chests bypassing the security.
 | `tigerchests.manage` | Allows to reload the plugin and manage all chests of the server.
 | `tigerchests.*` | Gives all permissions.
 
